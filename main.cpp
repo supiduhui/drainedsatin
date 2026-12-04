@@ -39,16 +39,33 @@ void vector_reverse() {
     (void)rev;
 }
 
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int vivid_summit();
-extern "C" void subtle_delta();
-extern "C" void bright_canyon();
+extern "C" void subtle_fjord();
+extern "C" void bright_hollow();
 
 int main() {
     shift_right();
     least_multiple();
     greatest_divisor();
     vector_reverse();
-    subtle_delta();
-    bright_canyon();
+    merge_text();
+    count_multiples();
+    subtle_fjord();
+    bright_hollow();
     return vivid_summit();
 }
